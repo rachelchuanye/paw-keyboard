@@ -1,5 +1,7 @@
 # 爪爪键盘
 
+爪爪键盘是一款会陪你打字的 Windows 桌宠。项目创意与交互需求由作者提出，第一阶段的程序代码、内置猫狗贴图及动画由 OpenAI Codex（AI 编程助手）制作。
+
 第一阶段交互原型，版本 0.1.0。从 [Windows 下载页](https://github.com/rachelchuanye/paw-keyboard/releases/tag/v0.1.0) 下载与电脑架构相符的 ZIP，解压后双击 `PawKeyboard.exe`。中文菜单从托盘爪印图标或宠物的右键菜单打开。首次使用请看同包的《使用说明.txt》。
 
 ![猫狗的待机、拍键与按鼠标姿态](tests/动作预览.png)
